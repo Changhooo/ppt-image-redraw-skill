@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT Image Redraw"
+  short_description: "Redraw research figures as fidelity-checked editable PowerPoint"
+  default_prompt: "Use $ppt-image-redraw to segment this figure, confirm which elements remain verbatim crops versus native PowerPoint objects, and produce a fidelity-checked editable PPTX."
